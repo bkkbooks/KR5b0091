@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5b0091/v1
+canonical_location: https://kanripo.org/bkk/KR5b0091/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 靈寶大鍊內旨行持機要
+  identifiers:
+    alt_id:
+    - DZ0407
+  date: '2015-08-28 23:49:19.630602'
+  source:
+    repository: kanripo
+    path: KR5b0091
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0091_000.yaml, hash: 'sha256:e10e32a144bff13afe779ad835995206001d0844190d8fceaa156fd5e27ef818'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0091_000.markers.yaml, hash: 'sha256:347a8bce16c19e56fdfc9b776ae55daab2f2c6eba49c114398f675c2c4131c52'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0091_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 60
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:bbb51f6c11b4067e0f8dac947d10f5bc8833b42fa742b497f52d6f2d2b7a5477
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
